@@ -246,7 +246,7 @@ article.detail p.pozn { font-size: .92rem; font-weight: 700; }
 .lead-radky { font-size: 1.05rem; }
 .lead-radky b { display: block; color: var(--ink); font-size: 1.12rem; }
 .lead-radky span { display: block; }
-.lead-radky span + span { margin-top: .9rem; }
+.lead-radky span + span { margin-top: .15rem; }
 .souhlas { margin-top: 1rem; font-weight: 700; color: var(--ink); }
 
 /* 29. 11. 2026 — úpravy dle Ivy: čtvercové fotky v nabídce, fotka vpravo, posuvné reference */
@@ -267,3 +267,16 @@ article.detail p.pozn { font-size: .92rem; font-weight: 700; }
 .ref-sipka:hover { background: var(--zelena); color: #fff; border-color: var(--zelena); }
 @media (max-width: 980px) { .ref-okno .ref { flex-basis: calc((100% - 1.5rem) / 2); } }
 @media (max-width: 640px) { .ref-okno .ref { flex-basis: 100%; } .ref-sipka { width: 36px; height: 36px; font-size: 1.2rem; } .ref-pas { gap: .4rem; } }
+
+/* 29.11. — užší kontaktní pás, pozvánka O mně, text O mně */
+.intro-grid.foto-vpravo.uzky { max-width: 900px; grid-template-columns: minmax(0,1fr) auto; gap: 2.4rem; }
+.intro-grid.foto-vpravo.uzky .lead { max-width: none; }
+@media (max-width: 768px) { .intro-grid.foto-vpravo.uzky { grid-template-columns: 1fr; } }
+.pozvanka { max-width: 860px; text-align: center; }
+.pozvanka .title { font-size: clamp(1.5rem, 2.6vw, 2.1rem); margin-bottom: 1.2rem; }
+.pozvanka p { font-size: 1.05rem; }
+.omne-grid p + p { margin-top: 1rem; }
+.omne-text { margin-top: 2.4rem; }
+.omne-text h2.title { font-size: 1.6rem; margin: 2.2rem 0 .8rem; }
+.omne-text h2.title:first-child { margin-top: 0; }
+.omne-text p + p { margin-top: 1rem; }
