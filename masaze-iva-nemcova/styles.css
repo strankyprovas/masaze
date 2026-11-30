@@ -280,3 +280,17 @@ article.detail p.pozn { font-size: .92rem; font-weight: 700; }
 .omne-text h2.title { font-size: 1.6rem; margin: 2.2rem 0 .8rem; }
 .omne-text h2.title:first-child { margin-top: 0; }
 .omne-text p + p { margin-top: 1rem; }
+.intro-grid.foto-vpravo.uzky.sirsi { max-width: 1080px; width: 100%; grid-template-columns: minmax(0,1fr) 300px; gap: 3rem; }
+.intro-grid.sirsi .intro-kruh { width: 100%; }
+@media (max-width: 768px) { .intro-grid.foto-vpravo.uzky.sirsi { grid-template-columns: 1fr; } .intro-grid.sirsi .intro-kruh { width: min(260px, 70%); } }
+@media (min-width: 1000px) { .intro-grid.sirsi h1.jeden-radek { white-space: nowrap; } }
+.omne-rada { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; align-items: start; }
+.omne-rada + .omne-rada { margin-top: 4.5rem; }
+.omne-rada .omne-text { margin-top: 0; }
+.omne-foto { margin: 0; position: sticky; top: 110px; }
+.omne-foto img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 14px; display: block; box-shadow: 0 18px 44px rgba(63,58,42,.14); }
+@media (max-width: 860px) {
+  .omne-rada { grid-template-columns: 1fr; gap: 1.6rem; }
+  .omne-foto { position: static; }
+  .omne-foto img { aspect-ratio: 3/2; }
+}
