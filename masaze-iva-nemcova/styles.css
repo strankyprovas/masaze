@@ -294,3 +294,13 @@ article.detail p.pozn { font-size: .92rem; font-weight: 700; }
   .omne-foto { position: static; }
   .omne-foto img { aspect-ratio: 3/2; }
 }
+
+/* 7. 12. 2026: úvody s kulatou fotkou a zápatí začínají pod logem v hlavičce */
+:root { --pod-logem: min(5vw, max(0px, (100vw - 1180px) / 2)); }
+.intro-grid.foto-vpravo.uzky.sirsi { max-width: none; width: auto; margin-inline: var(--pod-logem); }
+.intro-grid.foto-vpravo.uzky:not(.sirsi) { margin-left: var(--pod-logem); margin-right: auto; }
+.omne-foto img, .omne-rada .omne-foto img { aspect-ratio: auto; height: auto; object-fit: contain; }
+@media (min-width: 861px) {
+  .foot-grid { grid-template-columns: repeat(3, auto); justify-content: space-between; padding-inline: var(--pod-logem); }
+  .copy-obal { max-width: 1180px; margin: 0 auto; padding-inline: var(--pod-logem); }
+}
