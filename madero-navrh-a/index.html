@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madero Kralupy – Maderoterapie, masáže a Head Spa | Karolína Žohová</title>
+<meta name="description" content="Maderoterapie, lymfomodeling, masáže, Head Spa a Foot Spa v Kralupech nad Vltavou. Studio Karolíny Žohové od roku 2019. Ceník a online rezervace.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f2ec;--card:#fffdf9;--band:#e9dccd;--ink:#2f2a26;--muted:#6f655c;--line:#ddd0c2;--accent:#a8694b;--accent-d:#8c5539}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent-d)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.label{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:13px 24px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;border-radius:2px;transition:background .2s}
+.btn:hover{background:var(--accent-d)}
+.btn-line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+
+/* hlavička */
+header{position:sticky;top:0;z-index:10;background:rgba(247,242,236,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
+.logo i{color:var(--accent);font-weight:500}
+nav{display:flex;gap:26px}
+nav a{color:var(--ink);text-decoration:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+nav a:hover{color:var(--accent)}
+.hd .btn{padding:10px 18px;font-size:13px}
+
+/* úvod */
+.hero{background:var(--band)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:500}
+.hero h1 em{color:var(--accent-d)}
+.hero p.lead{font-size:18px;color:#4c433c;max-width:34em;margin:18px 0 26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:22px;font-size:14px;color:var(--muted)}
+
+section{padding:64px 0}
+.sec-h{margin-bottom:30px}
+.sec-h h2{font-size:clamp(34px,4.5vw,46px);font-weight:500}
+.sec-h p{color:var(--muted);margin:8px 0 0;max-width:40em}
+
+/* ceník */
+.cat{margin-bottom:44px}
+.cat>h3{font-size:30px;font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:8px;margin-bottom:4px}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row .n{font-family:"Cormorant Garamond",serif;font-size:23px;font-weight:600}
+.row .d{grid-column:1/2;font-size:15px;color:var(--muted);line-height:1.5}
+.row .p{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600;white-space:nowrap;text-align:right}
+.row .t{font-size:13px;color:var(--muted);text-align:right;white-space:nowrap;letter-spacing:.04em}
+.cdesc{font-size:15px;color:var(--muted);margin:8px 0 0}
+.row .side{grid-row:1/3;grid-column:2;text-align:right}
+.tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--band);color:var(--accent-d);padding:2px 8px;margin-left:8px;vertical-align:middle;font-family:Jost,sans-serif;font-weight:500}
+
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:13px 0;font-size:15px;color:var(--accent-d);display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:20px;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+.det{padding:0 0 18px;font-size:15.5px;color:#4c433c}
+.det p{margin:0 0 10px}
+.det ul{margin:6px 0 0;padding-left:20px}
+.det li{margin:2px 0}
+.det h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:14px 0 4px;color:var(--ink);font-weight:500}
+.note{font-size:14px;color:var(--muted);margin-top:8px}
+.book-cta{text-align:center;padding:26px;background:var(--card);border:1px solid var(--line)}
+.book-cta p{margin:0 0 14px}
+
+/* o mně */
+.about{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.about img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.about p{margin:0 0 14px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.stats b{display:block;font-family:"Cormorant Garamond",serif;font-size:32px;font-weight:600;line-height:1}
+.stats span{font-size:13px;color:var(--muted)}
+
+/* recenze */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:var(--card);border:1px solid var(--line);padding:22px}
+.rev p{margin:0 0 12px;font-size:15.5px}
+.rev .who{font-size:13px;color:var(--muted)}
+.stars{color:var(--accent);letter-spacing:2px;font-size:14px}
+
+/* kontakt */
+.contact{background:var(--band)}
+.ct{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.ct h3{font-size:24px;margin-bottom:8px}
+.ct p{margin:0}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:3px 0}
+.hours td:last-child{text-align:right}
+footer{padding:26px 0;font-size:13px;color:var(--muted);text-align:center}
+
+/* mobil */
+.mbar{display:none}
+@media (max-width:860px){
+  nav{display:none}
+  .hero .wrap,.about .wrap{grid-template-columns:1fr;gap:28px}
+  .hero .wrap{padding-top:34px;padding-bottom:40px}
+  .hero img{order:-1;aspect-ratio:16/10}
+  .about img{aspect-ratio:4/3}
+  .revs,.ct{grid-template-columns:1fr}
+  section{padding:48px 0}
+  body{padding-bottom:70px}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px;gap:10px}
+  .mbar a{flex:1;text-align:center}
+}
+@media (max-width:420px){
+  .logo{font-size:22px}
+  .hd .btn{padding:9px 12px;font-size:12px;letter-spacing:.08em}
+  .row .n{font-size:21px}
+  .row .p{font-size:22px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#">Madero <i>Kralupy</i></a>
+    <nav>
+      <a href="#cenik">Ceník</a>
+      <a href="#o-mne">O mně</a>
+      <a href="#recenze">Recenze</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="btn" href="https://partner.notino.com/api/notino-partner/b2c/redirect/link/8xjZd0kdHb4l" target="_blank" rel="noopener">Rezervovat</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="label">Kralupy nad Vltavou · od roku 2019</p>
+      <h1>Maderoterapie, masáže <em>a Head Spa</em></h1>
+      <p class="lead">Studio Karolíny Žohové. Maderoterapie, lymfomodeling a nově japonský rituál Head Spa – péče, která nepospíchá.</p>
+      <div class="cta">
+        <a class="btn" href="https://partner.notino.com/api/notino-partner/b2c/redirect/link/8xjZd0kdHb4l" target="_blank" rel="noopener">Rezervovat termín</a>
+        <a class="btn btn-line" href="#cenik">Ceník</a>
+      </div>
+      <div class="facts"><span>★ 4,6 / 5 · 171 recenzí Google</span><span>Palackého 119/15</span><span>Po–Čt 10–18 · Pá 10–16</span></div>
+    </div>
+    <img src="foto/studio-01.jpg" alt="Studio Madero Kralupy" width="1400" height="1050">
+  </div>
+</div>
+
+<main>
+<section id="cenik">
+  <div class="wrap">
+    <div class="sec-h">
+      <p class="label">Ceník</p>
+      <h2>Procedury a ceny</h2>
+      <p>U každé procedury najdete délku i cenu. U Head Spa a Foot Spa vám rádi poradíme s výběrem varianty. Podrobnosti a kontraindikace si rozklikněte.</p>
+    </div>
+
+    <div class="cat">
+      <h3>Maderoterapie</h3>
+      <div class="row">
+        <div class="n">Maderoterapie těla</div>
+        <div class="side"><div class="p">950 Kč</div><div class="t">50 min</div></div>
+        <div class="d">Cílená péče o tělo dřevěnými pomůckami – podpora prokrvení, lymfatického oběhu a péče o pokožku se sklonem k celulitidě.</div>
+      </div>
+      <details>
+        <summary>Kontraindikace – maderoterapie těla</summary>
+        <div class="det"><ul>
+          <li>Trombóza nebo podezření na trombózu</li><li>Výrazné křečové žíly</li><li>Akutní záněty, horečka a infekční onemocnění</li><li>Otevřené rány, kožní infekce a nezahojená poranění</li><li>Čerstvé operace a úrazy</li><li>Poruchy srážlivosti krve a léky na ředění krve</li><li>Závažná srdečně-cévní onemocnění</li><li>Aktivní onkologické onemocnění nebo probíhající léčba</li><li>Těhotenství</li><li>Menstruace, zejména při silném krvácení</li>
+        </ul></div>
+      </details>
+      <div class="row">
+        <div class="n">Maderoterapie obličeje</div>
+        <div class="side"><div class="p">750 Kč</div><div class="t">40 min</div></div>
+        <div class="d">Lifting bez injekcí. Jemná kosmetická masáž tváře, čelistí a dekoltu – podpora mikrocirkulace a svěží vzhled pleti.</div>
+      </div>
+      <details>
+        <summary>Kontraindikace – maderoterapie obličeje</summary>
+        <div class="det"><ul>
+          <li>Hnisavá kožní onemocnění a aktivní infekce obličeje</li><li>Bolestivé záněty obličejových nervů</li><li>Výrazně podrážděná nebo spálená pokožka po opalování</li><li>Akutní záněty v oblasti hlavy, uší, očí, zubů nebo rtů</li><li>Čerstvé kosmetické a estetické zákroky</li><li>Po aplikaci botulotoxinu (Botox) – nejdříve po 2 měsících</li>
+        </ul></div>
+      </details>
+      <details>
+        <summary>Co je maderoterapie?</summary>
+        <div class="det"><p>Tradiční jihoamerická technika tvarování postavy a obličeje pomocí ručně opracovaných dřevěných nástrojů, která zpevňuje pokožku, podporuje lymfu a přináší viditelné výsledky bez bolesti a injekcí.</p></div>
+      </details>
+    </div>
+
+    <div class="cat">
+      <h3>Lymfomodeling</h3>
+      <div class="row">
+        <div class="n">Lymfomodeling</div>
+        <div class="side"><div class="p">1 950 Kč</div><div class="t">50 min</div></div>
+        <div class="d">Detox &amp; úleva od otoků. Manuální technika podporující tok lymfy (břicho-boky-záda, nohy-hýždě) – pocit lehkosti a odlehčení.</div>
+      </div>
+      <details>
+        <summary>Kontraindikace – lymfomodeling</summary>
+        <div class="det"><ul>
+          <li>Akutní zánětlivá a infekční onemocnění</li><li>Horečka a celková slabost organismu</li><li>Aktivní onkologické onemocnění nebo probíhající léčba</li><li>Těhotenství a kojení – nutné individuální posouzení</li><li>Srdeční nebo ledvinová nedostatečnost</li><li>Čerstvé operační jizvy, hematomy a nezahojená poranění</li><li>Výrazné kožní problémy v oblasti ošetření</li><li>Menstruace, zejména při silném krvácení</li>
+        </ul></div>
+      </details>
+    </div>
+
+    <div class="cat">
+      <h3>Masáže</h3>
+      <div class="row">
+        <div class="n">Relaxační masáž</div>
+        <div class="side"><div class="p">950 Kč</div><div class="t">60 min</div></div>
+        <div class="d">Čas jen pro vás. Plynulé masážní techniky pro uvolnění svalového napětí a celkové zklidnění těla i mysli.</div>
+      </div>
+      <div class="row">
+        <div class="n">Ájurvédská masáž</div>
+        <div class="side"><div class="p">1 050 Kč</div><div class="t">60 min</div></div>
+        <div class="d">Rituál harmonie. Tradiční technika inspirovaná ájurvédou – teplo, olej a rytmické pohyby pro hluboké uvolnění.</div>
+      </div>
+      <details>
+        <summary>Kontraindikace – relaxační a ájurvédská masáž</summary>
+        <div class="det"><ul>
+          <li>Horečka, chřipka, nachlazení a akutní infekce</li><li>Akutní zánětlivá onemocnění</li><li>Neléčený nebo nekontrolovaný vysoký krevní tlak</li><li>Závažná srdeční onemocnění</li><li>Trombóza nebo podezření na trombózu</li><li>Aktivní onkologické onemocnění nebo probíhající léčba</li><li>Těhotenství bez předchozí konzultace s lékařem</li><li>Silná nebo bolestivá menstruace</li><li>Požití alkoholu nebo návykových látek</li><li>Otevřené rány, popáleniny a kožní onemocnění</li><li>Výrazné křečové žíly v ošetřované oblasti</li>
+        </ul></div>
+      </details>
+    </div>
+
+    <div class="cat">
+      <h3>Head Spa <span class="tag">Novinka</span></h3>
+      <p class="cdesc">Japonský rituál péče o pokožku hlavy a vlasy – Klasické, Anti-Hair Loss, Balance a Express.</p>
+      <div class="row">
+        <div class="n">Klasické / Anti-Hair Loss / Balance · 90 min</div>
+        <div class="side"><div class="p">1 850 Kč</div></div>
+              </div>
+      <div class="row">
+        <div class="n">Klasické / Anti-Hair Loss / Balance · 120 min</div>
+        <div class="side"><div class="p">2 490 Kč</div></div>
+      </div>
+      <div class="row">
+        <div class="n">Express Head Spa · 60 min</div>
+        <div class="side"><div class="p">1 550 Kč</div></div>
+      </div>
+      <details>
+        <summary>Co obsahuje Head Spa?</summary>
+        <div class="det">
+          <p>Head Spa je japonský rituál hluboké péče o pokožku hlavy a vlasy. Propojuje techniku, vůni a ticho.</p>
+          <ul>
+            <li>Hloubkové čištění pokožky hlavy a vlasů</li>
+            <li>Masáž šíje, ramen a celé hlavy</li>
+            <li>Aromaterapie a tepelný zábal</li>
+            <li>Hluboká úleva, klid a zlepšení kvality vlasů</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>Kontraindikace – Head Spa</summary>
+        <div class="det"><ul>
+          <li>Akutní kožní onemocnění, ekzémy a infekce pokožky hlavy</li><li>Horečka, chřipka, nachlazení a akutní infekční onemocnění</li><li>Akutní zánětlivá onemocnění</li><li>Otevřené rány a poranění hlavy nebo krku</li><li>Silná migréna nebo akutní bolest hlavy</li><li>Závažná srdečně-cévní onemocnění</li><li>Těhotenství – vhodnost individuálně posoudit</li><li>Stav po nedávné operaci nebo zákroku</li>
+        </ul></div>
+      </details>
+    </div>
+
+    <div class="cat">
+      <h3>Foot Spa <span class="tag">Novinka</span></h3>
+      <p class="cdesc">Relaxační lázeňská péče pro unavené nohy – teplá lázeň, péče o pokožku a masážní techniky.</p>
+      <div class="row">
+        <div class="n">Foot Spa 60 min</div>
+        <div class="side"><div class="p">1 250 Kč</div></div>
+      </div>
+      <div class="row">
+        <div class="n">Foot Spa 90 min</div>
+        <div class="side"><div class="p">1 690 Kč</div></div>
+      </div>
+      <div class="row">
+        <div class="n">Foot Spa 120 min</div>
+        <div class="side"><div class="p">2 190 Kč</div></div>
+      </div>
+    </div>
+
+    <div class="cat">
+      <h3>Balíček</h3>
+      <div class="row">
+        <div class="n">Head Spa + Foot Spa <span class="tag">Zvýhodněný</span></div>
+        <div class="side"><div class="p">3 000 Kč</div><div class="t">120 min</div></div>
+        <div class="d">Kompletní péče pro hlavu i nohy – dva oblíbené rituály v jednom. Restart od hlavy až k patám.</div>
+      </div>
+      <p class="note">Naše procedury jsou šetrné a příjemné, přesto nejsou vhodné pro každého. Uvedené seznamy kontraindikací nejsou úplné – vhodnost procedury se může lišit podle individuálního zdravotního stavu a užívaných léků. Pokud si nejste jistá, ozvěte se nám před rezervací. Vaše pohodlí a bezpečí je pro nás vždy na prvním místě.</p>
+    </div>
+
+    <div class="book-cta">
+      <p>Termín si vyberete online v rezervačním kalendáři.</p>
+      <a class="btn" href="https://partner.notino.com/api/notino-partner/b2c/redirect/link/8xjZd0kdHb4l" target="_blank" rel="noopener">Rezervovat termín</a>
+    </div>
+  </div>
+</section>
+
+<section id="o-mne" class="about">
+  <div class="wrap">
+    <img src="foto/studio-02.jpg" alt="Studio Madero Kralupy – Karolína Žohová" loading="lazy" width="1400" height="933">
+    <div>
+      <p class="label">O mně · Karolína Žohová</p>
+      <h2 style="font-size:clamp(32px,4vw,42px);font-weight:500;margin-bottom:16px">Ruka, která poslouchá tělo</h2>
+      <p>Za Madero Kralupy stojí člověk, kterého baví péče o druhé. K wellness mě přivedl zájem o lidské tělo a možnosti, jak mu dopřát odpočinek, regeneraci a příjemnou péči.</p>
+      <p>Věnuji se maderoterapii, lymfomodelingu, Head Spa a relaxačním rituálům. Zakládám si na individuálním přístupu, důvěře a příjemné atmosféře – věřím totiž, že návštěva salonu není jen o proceduře, ale hlavně o pocitu, se kterým odcházíte.</p>
+      <details>
+        <summary>O studiu</summary>
+        <div class="det">
+          <p>Studio Madero Kralupy vzniklo v roce 2019 s jednoduchou myšlenkou – že péče o tělo a mysl si zaslouží čas, klid a poctivé řemeslo. Nejlepší výsledky přicházejí tam, kde se nepospíchá: kde se procedura odvíjí jako rituál, ne jako odbavení.</p>
+          <p>Klientky se sem vracejí pro maderoterapii – tradiční jihoamerickou techniku tvarování postavy a obličeje pomocí ručně opracovaných dřevěných nástrojů. K tomu nově přibyl Head Spa, japonský rituál péče o pokožku hlavy a vlasy, a jemný lymfomodeling pro detoxikaci a úlevu od otoků.</p>
+        </div>
+      </details>
+      <div class="stats">
+        <div><b>2019</b><span>od založení</span></div>
+        <div><b>6 let</b><span>zkušeností</span></div>
+        <div><b>4,6 ★</b><span>171 recenzí Google</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="recenze">
+  <div class="wrap">
+    <div class="sec-h">
+      <p class="label">Recenze · Google 4,6 / 5 ze 171 hodnocení</p>
+      <h2>Co říkají klientky</h2>
+    </div>
+    <div class="revs">
+      <div class="rev"><div class="stars">★★★★★</div><p>Maderoterapie u Karolíny je úžasná zkušenost. Zlaté ruce, klidné prostředí a výsledky na těle byly znát hned po pár návštěvách. Vrátím se určitě.</p><div class="who">Lucie K., Kralupy nad Vltavou</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>Maderoterapie obličeje je super – pleť svěží, kontury výraznější. Bez injekcí, jen šikovné ruce a dřevěné pomůcky.</p><div class="who">Jana M., Mělník</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>Lymfomodeling po pár sezeních zázračně pomohl s otoky nohou. Karolína je profík a má skvělý cit pro tělo.</p><div class="who">Karolína B., Kralupy</div></div>
+    </div>
+    <details style="margin-top:10px">
+      <summary>Další recenze</summary>
+      <div class="det revs" style="padding-top:6px">
+        <div class="rev"><div class="stars">★★★★★</div><p>Anticelulitidní program mi dal výsledky, které jsem hledala roky. Profesionální přístup a milé prostředí – chodím pravidelně.</p><div class="who">Tereza S., Praha-Západ</div></div>
+        <div class="rev"><div class="stars">★★★★★</div><p>Koupila jsem dárkový poukaz pro maminku a byla nadšená. Krásné prostředí, milý přístup – skvělý tip na dárek.</p><div class="who">Petra V., Kralupy</div></div>
+        <div class="rev"><div class="stars">★★★★★</div><p>Chodím sem pravidelně už několik let. Cena odpovídá kvalitě, výsledky jsou viditelné. Nejlepší volba v Kralupech.</p><div class="who">Eva N., Kralupy</div></div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section id="kontakt" class="contact">
+  <div class="wrap">
+    <div class="sec-h">
+      <p class="label">Kontakt</p>
+      <h2>Najdete nás v centru Kralup</h2>
+    </div>
+    <div class="ct">
+      <div>
+        <h3>Adresa</h3>
+        <p>Madero Kralupy<br>Palackého 119/15<br>278 01 Kralupy nad Vltavou</p>
+        <p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pal%C3%A1ck%C3%A9ho+119%2F15%2C+Kralupy+nad+Vltavou" target="_blank" rel="noopener">Zobrazit na mapě</a></p>
+      </div>
+      <div>
+        <h3>Otevírací doba</h3>
+        <table class="hours">
+          <tr><td>Po–Čt</td><td>10:00–18:00</td></tr>
+          <tr><td>Pá</td><td>10:00–16:00</td></tr>
+          <tr><td>So–Ne</td><td>zavřeno</td></tr>
+        </table>
+        <p class="note">Po předchozí domluvě.</p>
+      </div>
+      <div>
+        <h3>Rezervace a dotazy</h3>
+        <p>Tel.: <a href="tel:+420778644753">+420 778 644 753</a><br>E-mail: <a href="mailto:maderokralupy@gmail.com">maderokralupy@gmail.com</a></p>
+        <p style="margin-top:16px"><a class="btn" href="https://partner.notino.com/api/notino-partner/b2c/redirect/link/8xjZd0kdHb4l" target="_blank" rel="noopener">Rezervovat online</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Madero Kralupy · Karolína Žohová</div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-line" href="tel:+420778644753">Zavolat</a>
+  <a class="btn" href="https://partner.notino.com/api/notino-partner/b2c/redirect/link/8xjZd0kdHb4l" target="_blank" rel="noopener">Rezervovat</a>
+</div>
+</body>
+</html>
