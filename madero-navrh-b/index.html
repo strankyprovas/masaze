@@ -90,6 +90,28 @@ summary:focus-visible{outline:2px solid var(--rose-d);outline-offset:2px;border-
 .card details[open] .det{position:absolute;left:-1px;right:-1px;top:100%;background:#fff;border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;padding:4px 16px 16px;box-shadow:0 18px 30px rgba(60,40,25,.14)}
 .card details[open] .det::before{content:"";display:block;border-top:1px solid var(--line);margin:0 0 10px}
 
+
+/* rozbalovaci prehled pod tlacitkem Rezervovat */
+.vse{margin-top:16px;max-width:520px;background:var(--cream);color:var(--ink);border-color:transparent}
+.vse>summary{padding:14px 20px;font-size:16px}
+.vse-in{padding:0 12px 12px;display:grid;gap:8px}
+.vse-in>details{background:#fff}
+.vse-odk{list-style:none;padding:0!important;display:grid;gap:2px}
+.vse-odk a{display:block;padding:7px 0;text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}
+.vse-odk li:last-child a{border:0}
+.vse-cen{margin:0;border-top:0}
+.vse-cen li{font-size:15px;padding:7px 0}
+.vse-cen li.sk{display:block;font-family:Cormorant,serif;font-size:21px;font-weight:600;border-bottom:0;padding:12px 0 0;color:var(--ink)}
+.vse-cen li.sk:first-child{padding-top:0}
+.vse-kon{display:grid;gap:6px}
+.vse-kon details{background:var(--paper)}
+.vse-kon summary{font-weight:500;padding:9px 14px}
+@media(min-width:901px){
+.hero{overflow:visible;overflow-x:clip}
+.vse{position:relative}
+.vse[open]{border-radius:14px 14px 0 0}
+.vse[open]>.vse-in{position:absolute;left:0;right:0;top:100%;z-index:8;background:var(--cream);border-radius:0 0 14px 14px;box-shadow:0 24px 40px rgba(20,12,8,.35);max-height:62vh;overflow:auto}
+}
 /* head spa pás */
 .band{background:var(--sage);color:var(--cream)}
 .band .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
@@ -113,6 +135,8 @@ summary:focus-visible{outline:2px solid var(--rose-d);outline-offset:2px;border-
 .nums span{font-size:13px;color:var(--muted)}
 
 /* recenze */
+.rating a{color:inherit}
+.rev-vse{text-align:center;margin:28px 0 0}
 .reviews{background:var(--cream)}
 .revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .rev{background:#fff;border-radius:20px;padding:24px}
@@ -189,7 +213,29 @@ footer{background:var(--dark);color:#bba998;text-align:center;font-size:13px;pad
         <a class="pill pill-rose" href="https://partner.notino.com/api/notino-partner/b2c/redirect/link/8xjZd0kdHb4l" target="_blank" rel="noopener">Rezervovat termín <span class="arr">↗</span></a>
         <a class="pill pill-out" href="#procedury">Procedury a ceny</a>
       </div>
-      <div class="rating"><b>★★★★★</b> 4,6 / 5 · 171 recenzí na Googlu</div>
+<!--VSE-->
+      <details class="vse" id="prehled">
+        <summary>Procedury, ceník a kontraindikace</summary>
+        <div class="vse-in">
+          <details><summary>Procedury</summary><div class="det"><ul class="vse-odk"><li><a href="#p-madero-telo">Maderoterapie těla</a></li><li><a href="#p-madero-oblicej">Maderoterapie obličeje</a></li><li><a href="#p-lymfo">Lymfomodeling</a></li><li><a href="#p-relax">Relaxační masáž</a></li><li><a href="#p-ajurveda">Ájurvédská masáž</a></li><li><a href="#p-headspa">Head Spa rituály</a></li><li><a href="#p-footspa">Foot Spa</a></li><li><a href="#p-balicek">Head Spa + Foot Spa</a></li></ul></div></details>
+          <details><summary>Ceník</summary><div class="det"><ul class="prices vse-cen"><li class="sk">Maderoterapie těla</li><li><span>50 min</span><b>950 Kč</b></li><li class="sk">Maderoterapie obličeje</li><li><span>40 min</span><b>750 Kč</b></li><li class="sk">Lymfomodeling</li><li><span>50 min</span><b>1 950 Kč</b></li><li class="sk">Relaxační masáž</li><li><span>60 min</span><b>950 Kč</b></li><li class="sk">Ájurvédská masáž</li><li><span>60 min</span><b>1 050 Kč</b></li><li class="sk">Head Spa rituály</li><li><span>Klasické / Anti-Hair Loss / Balance · 90 min</span><b>1 850 Kč</b></li><li><span>Klasické / Anti-Hair Loss / Balance · 120 min</span><b>2 490 Kč</b></li><li><span>Express Head Spa · 60 min</span><b>1 550 Kč</b></li><li class="sk">Foot Spa</li><li><span>60 min</span><b>1 250 Kč</b></li><li><span>90 min</span><b>1 690 Kč</b></li><li><span>120 min</span><b>2 190 Kč</b></li><li class="sk">Head Spa + Foot Spa</li><li><span>120 min</span><b>3 000 Kč</b></li></ul></div></details>
+          <details><summary>Kontraindikace</summary><div class="det vse-kon"><details><summary>Maderoterapie těla</summary><div class="det"><ul>
+            <li>Trombóza nebo podezření na trombózu</li><li>Výrazné křečové žíly</li><li>Akutní záněty, horečka a infekční onemocnění</li><li>Otevřené rány, kožní infekce a nezahojená poranění</li><li>Čerstvé operace a úrazy</li><li>Poruchy srážlivosti krve a léky na ředění krve</li><li>Závažná srdečně-cévní onemocnění</li><li>Aktivní onkologické onemocnění nebo probíhající léčba</li><li>Těhotenství</li><li>Menstruace, zejména při silném krvácení</li>
+          </ul></div></details><details><summary>Maderoterapie obličeje</summary><div class="det"><ul>
+            <li>Hnisavá kožní onemocnění a aktivní infekce obličeje</li><li>Bolestivé záněty obličejových nervů</li><li>Výrazně podrážděná nebo spálená pokožka po opalování</li><li>Akutní záněty v oblasti hlavy, uší, očí, zubů nebo rtů</li><li>Čerstvé kosmetické a estetické zákroky</li><li>Po aplikaci botulotoxinu (Botox) – nejdříve po 2 měsících</li>
+          </ul></div></details><details><summary>Lymfomodeling</summary><div class="det"><ul>
+            <li>Akutní zánětlivá a infekční onemocnění</li><li>Horečka a celková slabost organismu</li><li>Aktivní onkologické onemocnění nebo probíhající léčba</li><li>Těhotenství a kojení – nutné individuální posouzení</li><li>Srdeční nebo ledvinová nedostatečnost</li><li>Čerstvé operační jizvy, hematomy a nezahojená poranění</li><li>Výrazné kožní problémy v oblasti ošetření</li><li>Menstruace, zejména při silném krvácení</li>
+          </ul></div></details><details><summary>Relaxační masáž</summary><div class="det"><ul>
+            <li>Horečka, chřipka, nachlazení a akutní infekce</li><li>Akutní zánětlivá onemocnění</li><li>Neléčený nebo nekontrolovaný vysoký krevní tlak</li><li>Závažná srdeční onemocnění</li><li>Trombóza nebo podezření na trombózu</li><li>Aktivní onkologické onemocnění nebo probíhající léčba</li><li>Těhotenství bez předchozí konzultace s lékařem</li><li>Silná nebo bolestivá menstruace</li><li>Požití alkoholu nebo návykových látek</li><li>Otevřené rány, popáleniny a kožní onemocnění</li><li>Výrazné křečové žíly v ošetřované oblasti</li>
+          </ul></div></details><details><summary>Ájurvédská masáž</summary><div class="det"><ul>
+            <li>Horečka, chřipka, nachlazení a akutní infekce</li><li>Akutní zánětlivá onemocnění</li><li>Neléčený nebo nekontrolovaný vysoký krevní tlak</li><li>Závažná srdeční onemocnění</li><li>Trombóza nebo podezření na trombózu</li><li>Aktivní onkologické onemocnění nebo probíhající léčba</li><li>Těhotenství bez předchozí konzultace s lékařem</li><li>Silná nebo bolestivá menstruace</li><li>Požití alkoholu nebo návykových látek</li><li>Otevřené rány, popáleniny a kožní onemocnění</li><li>Výrazné křečové žíly v ošetřované oblasti</li>
+          </ul></div></details><details><summary>Head Spa rituály</summary><div class="det"><ul>
+            <li>Akutní kožní onemocnění, ekzémy a infekce pokožky hlavy</li><li>Horečka, chřipka, nachlazení a akutní infekční onemocnění</li><li>Akutní zánětlivá onemocnění</li><li>Otevřené rány a poranění hlavy nebo krku</li><li>Silná migréna nebo akutní bolest hlavy</li><li>Závažná srdečně-cévní onemocnění</li><li>Těhotenství – vhodnost individuálně posoudit</li><li>Stav po nedávné operaci nebo zákroku</li>
+          </ul></div></details><details><summary>Foot Spa</summary><div class="det"><p>Procedury jsou šetrné a příjemné, přesto nejsou vhodné pro každého. Pokud si nejste jistá, ozvěte se nám před rezervací – viz také <a href="#dobre-vedet">Než se objednáte</a>.</p></div></details><details><summary>Head Spa + Foot Spa</summary><div class="det"><p>Platí kontraindikace uvedené u Head Spa. Pokud si nejste jistá, ozvěte se nám před rezervací – viz také <a href="#dobre-vedet">Než se objednáte</a>.</p></div></details></div></details>
+        </div>
+      </details>
+<!--/VSE-->
+      <div class="rating"><b>★★★★★</b> <a href="https://maps.google.com/?cid=4658888955758780103" target="_blank" rel="noopener">5,0 / 5 · 48 recenzí na Googlu</a></div>
     </div>
     <div class="photo"><img src="foto/studio-01.jpg" alt="Studio Madero Kralupy" width="1400" height="1050"></div>
   </div>
@@ -351,7 +397,7 @@ footer{background:var(--dark);color:#bba998;text-align:center;font-size:13px;pad
       <div class="nums">
         <div><b>2019</b><span>od založení</span></div>
         <div><b>6 let</b><span>zkušeností</span></div>
-        <div><b>4,6 ★</b><span>171 recenzí Google</span></div>
+        <div><b>5,0 ★</b><span>48 recenzí na Googlu</span></div>
       </div>
     </div>
     <img src="foto/studio-02.jpg" alt="Interiér studia Madero Kralupy" loading="lazy" width="1400" height="933">
@@ -361,17 +407,18 @@ footer{background:var(--dark);color:#bba998;text-align:center;font-size:13px;pad
 <section id="recenze" class="reviews">
   <div class="wrap">
     <div class="sec-h">
-      <p class="eyebrow">4,6 / 5 · 171 recenzí na Googlu</p>
+      <p class="eyebrow">5,0 / 5 · 48 recenzí na Googlu</p>
       <h2>Co říkají klientky</h2>
     </div>
     <div class="revs">
-      <div class="rev"><div class="st">★★★★★</div><q>Maderoterapie u Karolíny je úžasná zkušenost. Zlaté ruce, klidné prostředí a výsledky na těle byly znát hned po pár návštěvách. Vrátím se určitě.</q><div class="who">Lucie K. · Kralupy nad Vltavou</div></div>
-      <div class="rev"><div class="st">★★★★★</div><q>Maderoterapie obličeje je super – pleť svěží, kontury výraznější. Bez injekcí, jen šikovné ruce a dřevěné pomůcky.</q><div class="who">Jana M. · Mělník</div></div>
-      <div class="rev"><div class="st">★★★★★</div><q>Anticelulitidní program mi dal výsledky, které jsem hledala roky. Profesionální přístup a milé prostředí – chodím pravidelně.</q><div class="who">Tereza S. · Praha-Západ</div></div>
-      <div class="rev"><div class="st">★★★★★</div><q>Lymfomodeling po pár sezeních zázračně pomohl s otoky nohou. Karolína je profík a má skvělý cit pro tělo.</q><div class="who">Karolína B. · Kralupy</div></div>
-      <div class="rev"><div class="st">★★★★★</div><q>Koupila jsem dárkový poukaz pro maminku a byla nadšená. Krásné prostředí, milý přístup – skvělý tip na dárek.</q><div class="who">Petra V. · Kralupy</div></div>
-      <div class="rev"><div class="st">★★★★★</div><q>Chodím sem pravidelně už několik let. Cena odpovídá kvalitě, výsledky jsou viditelné. Nejlepší volba v Kralupech.</q><div class="who">Eva N. · Kralupy</div></div>
+      <div class="rev"><div class="st">★★★★★</div><q>Byla jsem na head spa a naprosto geniální. Takový relax jsem dlouho nezažila! Kája je hrozně milá a bylo mi tam fakt příjemně. Čisté a voňavé prostředí. Určitě se vrátím.</q><div class="who">Vendy S. · recenze na Googlu</div></div>
+      <div class="rev"><div class="st">★★★★★</div><q>Do studia Maderna v Kralupech dojíždím z Prahy, a to už samo o sobě něco znamená – kdyby to nestálo za to, tak tu cestu rozhodně nepodstupuji.</q><div class="who">L. K. · recenze na Googlu</div></div>
+      <div class="rev"><div class="st">★★★★★</div><q>Úžasná služba s úžasnou Karolinou. Nádherný jemný odpočinek v příjemném prostředí, kde na vás dýchne klid, jen co vstoupíte.</q><div class="who">Karmela S. · recenze na Googlu</div></div>
+      <div class="rev"><div class="st">★★★★★</div><q>Na Head Spa jsem byla poprvé a musím říct, že jsem byla opravdu nadšená. Určitě můžu doporučit! Skvělá je i dostupnost – kousek od parkovacího domu i nádraží.</q><div class="who">Šárka · recenze na Googlu</div></div>
+      <div class="rev"><div class="st">★★★★★</div><q>Skvělé místo na odpočinek. Vkusně zařízené a výborné služby. Využila jsem ájurvédskou masáž a head spa.</q><div class="who">Gabriela Š. · recenze na Googlu</div></div>
+      <div class="rev"><div class="st">★★★★★</div><q>Vyzkoušela jsem foot spa a bylo to skvělé. Ve studiu je příjemně a báječně to tam voní.</q><div class="who">Tereza Ř. · recenze na Googlu</div></div>
     </div>
+    <p class="rev-vse"><a class="pill pill-rose" href="https://maps.google.com/?cid=4658888955758780103" target="_blank" rel="noopener">Všech 48 recenzí na Googlu <span class="arr">↗</span></a></p>
   </div>
 </section>
 
